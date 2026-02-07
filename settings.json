@@ -30,8 +30,8 @@
     },
 
     "chat-messages": {
-      "enabled": true,
-      "repeat": true,
+      "enabled": false,
+      "repeat": false,
       "repeat-delay": 60,
 
       "messages": [
@@ -47,6 +47,6 @@
 
     "chat-log": false,
     "auto-reconnect": true,
-    "auto-reconnect-delay": 10000
+    "auto-reconnect-delay": 1000
   }
 }
